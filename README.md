@@ -1,8 +1,8 @@
 # XenKloud
 
-**Build. Push. Ship it worldwide.**
+**Build. Push. Deploy.**
 
-Deploy sites, apps, functions and client projects with a git push — flat CAD pricing, a hard cap so your bill never surprises you, and data that stays in Beauharnois, Quebec, Canada.
+Deploy sites, apps, functions and client projects with a git push — flat pricing, a hard cap so your bill never surprises you.
 
 [![Start free](https://www.xenkloud.com/deploy-button.svg)](https://www.xenkloud.com)
 
@@ -29,7 +29,7 @@ Every starter is a public MIT template: click Deploy, get your own copy of the r
 ## Why builders pick XenKloud
 
 - **No bill anxiety** — Free $0 · Builder $9 · Pro $29 · Agency $99 CAD/mo, hard-capped. Going over an allowance never adds a charge.
-- **Canada-first** — data residency in Beauharnois, Quebec.
+- **Preview every change** — every pull request gets its own preview link, send it to a client, merge on approval.
 - **Everything in one place** — sites, Node apps, functions, forms, databases and transactional email, deployed from git, zip, CLI or your AI agent.
 - **Built for agencies** — client teams, preview links and hand-over, so client sites ship without server babysitting.
 
