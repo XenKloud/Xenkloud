@@ -39,6 +39,10 @@ Every starter is a public MIT template: click Deploy, get your own copy of the r
 2. Push a change — it goes live. Open a pull request — you get a preview link.
 3. Grow into functions, forms, databases and email when you need them.
 
-Questions: support@xenkloud.com · Docs: [docs.xenkloud.com](https://docs.xenkloud.com/)
+## Community
+
+Ask questions, share what you built and suggest features in [Discussions](https://github.com/XenKloud/xenkloud/discussions). For account or billing questions, email support@xenkloud.com.
+
+Docs: [docs.xenkloud.com](https://docs.xenkloud.com/)
 
 If a starter saved you time, a ⭐ helps other builders find it.
